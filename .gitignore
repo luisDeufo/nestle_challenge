@@ -1,0 +1,65 @@
+# ======================
+# Go
+# ======================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.test
+*.out
+
+# Binarios compilados
+/bin/
+/build/
+/dist/
+
+# ======================
+# Go workspace / modules
+# ======================
+go.work
+go.work.sum
+
+# ======================
+# IDEs / Editors
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Docker
+# ======================
+**/.env
+docker-compose.override.yml
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# Coverage / profiling
+# ======================
+coverage.out
+*.pprof
+
+# ======================
+# Temporary files
+# ======================
+tmp/
+temp/
+
+# ======================
+# HTML forms (si son generados)
+# ======================
+internal/api/*.html~
